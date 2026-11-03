@@ -1,0 +1,14 @@
+{
+  "name": "trailhead",
+  "version": "1.4.0",
+  "description": "Find your next hike: trails ranked by distance, climb and rating.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "stats": "python3 scripts/stats.py"
+  },
+  "author": "Maya Chen",
+  "license": "MIT"
+}
