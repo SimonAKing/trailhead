@@ -1,0 +1,14 @@
+[
+  { "id": "eagle-ridge", "name": "Eagle Ridge Loop", "region": "Cascades", "miles": 7.4, "gain": 1820, "difficulty": "moderate", "rating": 4.8, "tags": ["views", "wildflowers"] },
+  { "id": "silver-falls", "name": "Silver Falls Trail", "region": "Willamette", "miles": 4.1, "gain": 640, "difficulty": "easy", "rating": 4.9, "tags": ["waterfall", "family"] },
+  { "id": "granite-pass", "name": "Granite Pass", "region": "Sierra", "miles": 11.2, "gain": 3350, "difficulty": "hard", "rating": 4.7, "tags": ["alpine", "lakes"] },
+  { "id": "fern-canyon", "name": "Fern Canyon", "region": "Redwood Coast", "miles": 3.3, "gain": 210, "difficulty": "easy", "rating": 4.8, "tags": ["forest", "creek"] },
+  { "id": "summit-lake", "name": "Summit Lake Traverse", "region": "Cascades", "miles": 9.6, "gain": 2480, "difficulty": "hard", "rating": 4.6, "tags": ["lakes", "views"] },
+  { "id": "coyote-hills", "name": "Coyote Hills", "region": "Bay Area", "miles": 5.2, "gain": 520, "difficulty": "easy", "rating": 4.4, "tags": ["sunset", "birds"] },
+  { "id": "bear-creek", "name": "Bear Creek Canyon", "region": "Rockies", "miles": 8.8, "gain": 2010, "difficulty": "moderate", "rating": 4.7, "tags": ["creek", "aspens"] },
+  { "id": "red-rock", "name": "Red Rock Arch", "region": "Desert Southwest", "miles": 6.0, "gain": 980, "difficulty": "moderate", "rating": 4.9, "tags": ["arch", "sunrise"] },
+  { "id": "misty-cove", "name": "Misty Cove Headland", "region": "Big Sur", "miles": 4.7, "gain": 760, "difficulty": "easy", "rating": 4.8, "tags": ["ocean", "views"] },
+  { "id": "high-meadow", "name": "High Meadow Trail", "region": "Rockies", "miles": 12.5, "gain": 3120, "difficulty": "hard", "rating": 4.5, "tags": ["alpine", "wildflowers"] },
+  { "id": "cedar-grove", "name": "Cedar Grove Path", "region": "Olympic", "miles": 2.6, "gain": 150, "difficulty": "easy", "rating": 4.6, "tags": ["forest", "family"] },
+  { "id": "lone-pine", "name": "Lone Pine Ridge", "region": "Sierra", "miles": 8.1, "gain": 2240, "difficulty": "moderate", "rating": 4.7, "tags": ["views", "sunset"] }
+]
