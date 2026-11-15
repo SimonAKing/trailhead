@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trailhead · Find your next hike</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <svg class="ridges" viewBox="0 0 800 240" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 240 L0 120 L90 70 L170 118 L280 30 L380 110 L470 64 L580 128 L690 46 L800 100 L800 240 Z" fill="#2b4486" opacity=".7"/>
+      <path d="M0 240 L0 160 L120 112 L230 168 L340 96 L460 176 L560 120 L680 170 L800 128 L800 240 Z" fill="#1a2b5c"/>
+      <path d="M0 240 L0 206 L150 170 L300 212 L450 180 L600 214 L800 176 L800 240 Z" fill="#0b1020"/>
+    </svg>
+    <nav>
+      <span class="logo"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 3-4 6 10Z"/></svg>Trailhead</span>
+      <a href="#">Explore</a><a href="#">Saved</a><a href="#">Map</a>
+    </nav>
+    <h1>Find your next <em>hike.</em></h1>
+    <p class="lede">12 trails · 84 miles · 18,280 ft of climb</p>
+    <div class="filters" role="tablist">
+      <button class="chip active" data-difficulty="">All trails</button>
+      <button class="chip" data-difficulty="easy">Easy</button>
+      <button class="chip" data-difficulty="moderate">Moderate</button>
+      <button class="chip" data-difficulty="hard">Hard</button>
+    </div>
+  </header>
+  <h3 class="section">Top rated this week</h3>
+  <main id="trails" class="grid"></main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
