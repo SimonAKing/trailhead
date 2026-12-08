@@ -1,6 +1,9 @@
 // Trailhead front end: fetches the ranked trails and draws a card for each.
+import { loadFavorites, toggleFavorite } from './favorites.js';
+
 const grid = document.querySelector('#trails');
 const chips = document.querySelectorAll('.chip');
+const favorites = loadFavorites();
 const colors = { easy: '#34d399', moderate: '#fbbf24', hard: '#fb7185' };
 
 // An elevation profile for each trail: the same shape every time, taller for more climb.
@@ -31,6 +34,7 @@ function card(trail) {
         <path d="${area}" fill="url(#fill-${trail.id})"/>
         <path d="${line}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke"/>
       </svg>
+      <button class="heart" data-id="${trail.id}" aria-pressed="${favorites.has(trail.id)}">♥</button>
       <div class="body">
         <span class="badge ${trail.difficulty}">${trail.difficulty}</span>
         <h2>${trail.name}</h2>
@@ -49,6 +53,12 @@ async function show(difficulty = '') {
   const trails = await fetch(`/api/trails${query}`).then(r => r.json());
   grid.innerHTML = trails.map(card).join('');
 }
+
+grid.addEventListener('click', event => {
+  const heart = event.target.closest('.heart');
+  if (!heart) return;
+  heart.setAttribute('aria-pressed', toggleFavorite(favorites, heart.dataset.id));
+});
 
 chips.forEach(chip => chip.addEventListener('click', () => {
   chips.forEach(c => c.classList.toggle('active', c === chip));
